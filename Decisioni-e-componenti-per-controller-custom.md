@@ -21,7 +21,7 @@ Proposte:
 |Argomento| Scelta tecnica|
 |--|--|
 |Batteria| utilizzare 2 celle in serie. 7.4V è adatta come tensione LEGO (6 x AA NiMh = 7.2V). La perdita di efficienza degli step-up con il motore a carico (fino a 1A) creano problemi di dissipazione. Si possono usare celle a minore densità di energia come in BuWizz, 800/850 mAh, non dovendo convertire.
-BMS apposito e ricarica USB-C. Caricabatterie USB-C sempre disponibili, più facile mettere in carica il treno.|
+|Ricarica|BMS apposito e ricarica USB-C. Caricabatterie USB-C sempre disponibili, più facile mettere in carica il treno.|
 |Controller| ESP32 C3 ? TBD|
 |Driver| DRV8833, breakout board compatta 18,5 * 16 mm|
   
