@@ -21,7 +21,7 @@ Proposta: utilizzare 2 celle in serie con BMS apposito. 7.4V è adatta come tens
 ## Driver motori
 
 |Driver|Corrente canale continua|Corrente picco|Note|Tensione lavoro|Approfondimenti|
-|--|--|--|--|--|
+|--|--|--|--|--|--|
 |DRV8833|1.2A|2A|2.7-10.8V||[info tecniche](https://www.pololu.com/product/2130)| 
 |DRV8835|1.2A|1.5A|0-11V||[info tecniche](https://www.pololu.com/product/2135)|	
 |WeMos MotorShield I2C v1.0|1.2A|?|2.5-15V| riprogrammarlo|[info tecniche](https://espeasy.readthedocs.io/en/latest/Plugin/P079_WemosMotorshield.html)|
@@ -37,13 +37,13 @@ Nota 2: meglio non usare stepper A4988 e DRV8825 perchè hanno tensione operativ
 
 |Capacità cella mAh|mAh @9V|Wh @9V|ore @0.16A|Prezzo|Formato|€/ Wh @9V|Negozio|
 |----|---|---|---|----|---|--------|-----|
-|-|400|4.4|2.5|9.99|9V|2.27|[shop](https://www.amazon.it/Trust-Ricaricabile-Caricabatteria-Necessario-Rilevatore/dp/B0FP57X7B5)|
-|880|362|3.256|2.26|14|16340|4.2997542997543|[shop](https://www.all-batteries.it/batteria-ricaricabile-litio-trustfire-tf-16340-3-7v-880mah-ct-acl9025.html)|
-|1400|576|5.18|3.59|5.95|LiPo|1.14864864864865|[shop](https://www.olimex.com/Products/Power-Supply/Lipo-battery/)|
-|2000|822|7.4|5.14|2.91|LiPo|0.393243243243243|[shop](https://hobbyking.com/en_us/turnigy-2000mah-1s-1c-lipoly-w-2-pin-jst-ph-connector.html)|
-|2600|1069|9.62|6.68|10.6|18650|1.1018711018711|[shop](https://www.gbconline.it/it/prodotti/schedaprodotto?codice=37.2400.30-18650-2600-Li-ion-18650-3.6v-2,6ah-con-circuito-di-protezione-polo-consumer-xtar)|
-|3000|1233|11.1|7.71|8.2|18650|0.738738738738739|[shop](https://www.technomediashop.it/pile-e-batterie/176-elemento-litio-3-7-18650-sky-ray-3ah-con-protezione-elettronica.html)|
-|3200|1316|11.84|8.22|14.9|18650|1.25844594594595|[shop](https://www.technomediashop.it/pile-e-batterie/219-elemento-litio-keeppower-18650-3200mah-3-7v-con-protezione-elettronica-integrata.html?gQT=0)|
+|-|400|4.4|2.5|9.99|9V|2.3|[shop](https://www.amazon.it/Trust-Ricaricabile-Caricabatteria-Necessario-Rilevatore/dp/B0FP57X7B5)|
+|880|362|3.256|2.26|14|16340|4.3|[shop](https://www.all-batteries.it/batteria-ricaricabile-litio-trustfire-tf-16340-3-7v-880mah-ct-acl9025.html)|
+|1400|576|5.18|3.59|5.95|LiPo|1.15|[shop](https://www.olimex.com/Products/Power-Supply/Lipo-battery/)|
+|2000|822|7.4|5.14|2.91|LiPo|0.39|[shop](https://hobbyking.com/en_us/turnigy-2000mah-1s-1c-lipoly-w-2-pin-jst-ph-connector.html)|
+|2600|1069|9.62|6.68|10.6|18650|1.10|[shop](https://www.gbconline.it/it/prodotti/schedaprodotto?codice=37.2400.30-18650-2600-Li-ion-18650-3.6v-2,6ah-con-circuito-di-protezione-polo-consumer-xtar)|
+|3000|1233|11.1|7.71|8.2|18650|0.74|[shop](https://www.technomediashop.it/pile-e-batterie/176-elemento-litio-3-7-18650-sky-ray-3ah-con-protezione-elettronica.html)|
+|3200|1316|11.84|8.22|14.9|18650|1.26|[shop](https://www.technomediashop.it/pile-e-batterie/219-elemento-litio-keeppower-18650-3200mah-3-7v-con-protezione-elettronica-integrata.html?gQT=0)|
 
 La stima della durata della batteria con un motore treno viene da https://www.philohome.com/ttrain/ttrain.htm
 
