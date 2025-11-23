@@ -15,4 +15,4 @@ Driver acquistabili:
 Note
 * Limite termico (thermal shutdown) dentro al LB1836M del PU.
 * Driver LEGO chip discontinued, Sostituibile con DRV8835 			
-* BuWizz mette due canali del driver in parallelo per maggiore corrente, per questo ne ha 4
+* Ogni driver è doppio e BuWizz a 4 uscite, quindi mette due canali del driver in parallelo per maggiore corrente
