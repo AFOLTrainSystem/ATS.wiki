@@ -1,11 +1,13 @@
 
 # Decisioni
 
-|Decisione|Vantaggio|Svantaggio|
+|Argomento|Vantaggio|Svantaggio|
 |---|---|---|
 | LiPo 1S con uscita 3.7V|meno spazio occupato, ESP32 già con ingresso e BMS LiPo|utilizzare boost step-up non efficienti per arrivare a tensione motori accettabile|
 | LiPo 2S con uscita 7.4V|tensione adatta ai motori, necessità di step down per i 3.3V ESP32 (ma su potenze ridicole)|più spazio occupato, BMS dedicato a parte|
-|Sistema integrato|meno collegamenti, meno ingombro?|spazio meno modulare|
+|Caricabatteria LiPo integrato|basta un cavo USB-C, una cosa in meno da portarsi|affidabilità|
+|Caricabatteria LiPo esterno|sicurezza|smontare la MOC per caricare la batteria, portarsi un oggetto in più|
+|Controller integrato|meno collegamenti, meno ingombro?|spazio meno modulare|
 |Controller separato da batteria|MOC "low profile"|più connettori|
 
 Note: 
@@ -13,7 +15,9 @@ Note:
 * BuWizz utilizza celle in parallelo 1S2P nel 2.0 ma nell'evoluzione sono passati a 3S nel 3.0
 
 Proposta:
-* utilizzare 2 celle in serie con BMS apposito: 7.4V è adatta come tensione LEGO (6 x AA NiMh = 7.2V). La perdita di efficienza degli step-up con il motore a carico (fino a 1A) creano problemi di dissipazione. Si possono usare celle a minore densità di energia come in BuWizz, 800/850 mAh, non dovendo convertire.
+* Batteria
+* * utilizzare 2 celle in serie. 7.4V è adatta come tensione LEGO (6 x AA NiMh = 7.2V). La perdita di efficienza degli step-up con il motore a carico (fino a 1A) creano problemi di dissipazione. Si possono usare celle a minore densità di energia come in BuWizz, 800/850 mAh, non dovendo convertire.
+* * BMS apposito e ricarica USB-C. Caricabatterie USB-C sempre disponibili, più facile mettere in carica il treno. Probabilmente meglio connettore su coperchio superiore.
 
 # Componenti
 
