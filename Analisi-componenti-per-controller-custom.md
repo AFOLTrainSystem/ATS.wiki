@@ -1,5 +1,16 @@
 
-## driver
+
+## Controller
+
+|Scheda|Caratteristiche particolari|Shop|
+|------|---------------|----|
+|ESP32-DevKit-LiPo Olimex|ESP32 con gestore BMS LiPo e ottima documentazione|[shop](https://www.olimex.com/Products/IoT/ESP32/ESP32-DevKit-LiPo/open-source-hardware)]
+
+## Driver motori
+
+Driver acquistabili:
+* https://www.pololu.com/product/2135
+* https://www.amazon.it/DRV8833-canali-propulsione-tensione-ingresso/dp/B0DHRFRG6X/	
 
 ## Confronto batterie custom
 
