@@ -8,9 +8,7 @@
 | ||||
 | ||||		
 
-Driver acquistabili:
-* https://www.pololu.com/product/2135
-* https://www.amazon.it/DRV8833-canali-propulsione-tensione-ingresso/dp/B0DHRFRG6X/	
+
 			
 Note
 * Limite termico (thermal shutdown) dentro al LB1836M del PU.
