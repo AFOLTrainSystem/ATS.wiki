@@ -8,7 +8,7 @@ Hardware custom
 * controller motori
 * pickup tensione 9V
 
-Info HW LEGO
+[Info HW LEGO e compatibile](https://github.com/AFOLTrainSystem/ATS/wiki/Info-HW-LEGO-e-compatibile)
 
 Tutorial riparazioni 9V
 
