@@ -1,1 +1,1 @@
-[Wiki Home(https://github.com/AFOLTrainSystem/ATS/wiki)]
+[Wiki Home](https://github.com/AFOLTrainSystem/ATS/wiki)
