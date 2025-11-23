@@ -4,11 +4,12 @@ Da definire home page wiki
 
 Architettura SW
 
-Hardware custom
-* controller motori
-* pickup tensione 9V
+* [Informazioni per hardware controller custom](https://github.com/AFOLTrainSystem/ATS/wiki/Analisi-componenti-per-controller-custom)
+* [Informazioni per pickup tensione 9V](https://github.com/AFOLTrainSystem/ATS/wiki/Info-pickup-9V)
+* [Info HW commerciale LEGO e compatibile](https://github.com/AFOLTrainSystem/ATS/wiki/Info-HW-LEGO-e-compatibile)
 
-[Info HW LEGO e compatibile](https://github.com/AFOLTrainSystem/ATS/wiki/Info-HW-LEGO-e-compatibile)
+
+* [Bibliografia utile](https://github.com/AFOLTrainSystem/ATS/wiki/Link-utili-per-info-HW-SW)
 
 Tutorial riparazioni 9V
 
