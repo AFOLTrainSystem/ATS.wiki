@@ -27,7 +27,7 @@ Proposte:
   
 ## Problemi
 
-*Connettore ricarica: Probabilmente meglio connettore su coperchio superiore ma tutti i BMS hanno connettore da un lato|
+* Connettore ricarica: Probabilmente meglio connettore su coperchio superiore ma tutti i BMS hanno connettore da un lato|
 
 
 # Analisi Componenti
