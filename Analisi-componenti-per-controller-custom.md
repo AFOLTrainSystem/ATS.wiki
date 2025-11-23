@@ -33,7 +33,7 @@ La stima della durata della batteria con un motore treno viene da https://www.ph
 
 | Descrizione | Carica | Scarica | Note | Link|
 |-------------|-----|---|---|---|
-| USB-C, ricarica LiPo 1S e boost | 1A | | scalda, usare alimentatore max 1A | [shop](https://it.aliexpress.com/item/1005005656423941.html) |
-| USB-C/micro, ricarica LiPo 1S e boost | 1A | 2A | scalda, usare alimentatore max 1A| [shop](https://it.aliexpress.com/item/1005006859718795.html)|
+| USB-C, ricarica LiPo 1S e boost | 1A | | non ha controllo ingresso, usare alimentatore max 1A | [shop](https://it.aliexpress.com/item/1005005656423941.html) |
+| USB-C/micro, ricarica LiPo 1S e boost | 1A | 2A | non ha controllo ingresso, usare alimentatore max 1A| [shop](https://it.aliexpress.com/item/1005006859718795.html)|
 
 
