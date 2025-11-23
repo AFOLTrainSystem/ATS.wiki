@@ -8,9 +8,12 @@
 
 ## Driver motori
 
-Driver acquistabili:
-* https://www.pololu.com/product/2135
-* https://www.amazon.it/DRV8833-canali-propulsione-tensione-ingresso/dp/B0DHRFRG6X/	
+|Driver|Corrente canale continua|Corrente picco|Tensione lavoro|Approdonimenti|
+|--|--|--|--|--|
+|DRV8833|1.2A|2A|2.7-10.8V|[info tecniche](https://www.pololu.com/product/2130)| 
+|DRV8835|1.2A|1.5A|0-11V|[info tecniche](https://www.pololu.com/product/2135)|	
+
+Altri driver: https://www.pololu.com/category/11/brushed-dc-motor-drivers
 
 ## Confronto batterie custom
 
