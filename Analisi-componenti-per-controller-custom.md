@@ -16,7 +16,7 @@ Proposta: utilizzare 2 celle in serie con BMS apposito. 7.4V è adatta come tens
 
 |Scheda|Caratteristiche particolari|Shop|
 |------|---------------|----|
-|ESP32-DevKit-LiPo Olimex|ESP32 con gestore BMS LiPo e ottima documentazione|[shop](https://www.olimex.com/Products/IoT/ESP32/ESP32-DevKit-LiPo/open-source-hardware)]
+|ESP32-DevKit-LiPo Olimex|ESP32 con gestore BMS LiPo e ottima documentazione|[shop](https://www.olimex.com/Products/IoT/ESP32/ESP32-DevKit-LiPo/open-source-hardware)|
 
 ## Driver motori
 
@@ -27,10 +27,10 @@ Proposta: utilizzare 2 celle in serie con BMS apposito. 7.4V è adatta come tens
 |WeMos MotorShield I2C v1.0|1.2A|?|2.5-15V|[riprogrammarlo prima dell'uso](https://hackaday.io/project/18439-motor-shield-reprogramming)|[info tecniche](https://espeasy.readthedocs.io/en/latest/Plugin/P079_WemosMotorshield.html)|
 |WeMos MotorShield I2C v2.0|1.2A|3.2A| ?-15V||[info tecniche](https://www.wemos.cc/en/latest/d1_mini_shield/motor.html)|
 
-
-Altri driver: https://www.pololu.com/category/11/brushed-dc-motor-drivers
-Nota 1: sono tutti a 2 canali
-Nota 2: meglio non usare stepper A4988 e DRV8825 perchè hanno tensione operativa oltre 8V quindi non possono essere usati se si usano LiPO 2S.
+Note:
+* sono tutti a 2 canali
+* Altri driver: https://www.pololu.com/category/11/brushed-dc-motor-drivers
+* non usare stepper A4988 e DRV8825 perchè hanno tensione operativa oltre 8V quindi non possono essere usati se si usano LiPO 2S.
 
 
 ## Confronto batterie custom
