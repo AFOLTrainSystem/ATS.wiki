@@ -1,4 +1,14 @@
 
+# Decisioni
+
+|Decisione|Vantaggio|Svantaggio|
+|---|---|---|
+| LiPo 1S con uscita 3.7V|meno spazio occupato, ESP32 già con ingresso e BMS LiPo|utilizzare boost step-up non efficienti per arrivare a tensione motori accettabile|
+| LiPo 2S con scita 7.4V|tensione adatta ai motori, necessità di step down per i 3.3V ESP32 (ma su potenze ridicole)|più spazio occupato, BMS dedicato a parte|
+
+Note: BuWizz utilizza celle multiple (2S nel 2.0, 3S nel 3.0)
+
+# Componenti
 
 ## Controller
 
@@ -14,6 +24,9 @@
 |DRV8835|1.2A|1.5A|0-11V|[info tecniche](https://www.pololu.com/product/2135)|	
 
 Altri driver: https://www.pololu.com/category/11/brushed-dc-motor-drivers
+
+Nota: meglio non usare stepper A4988 e DRV8825 perchè hanno tensione operativa oltre 8V quindi non possono essere usati se si usano LiPO 2S.
+
 
 ## Confronto batterie custom
 
