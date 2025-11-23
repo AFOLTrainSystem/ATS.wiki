@@ -28,3 +28,12 @@ Altri driver: https://www.pololu.com/category/11/brushed-dc-motor-drivers
 |3200|1316|11.84|8.22|14.9|18650|1.25844594594595|[shop](https://www.technomediashop.it/pile-e-batterie/219-elemento-litio-keeppower-18650-3200mah-3-7v-con-protezione-elettronica-integrata.html?gQT=0)|
 
 La stima della durata della batteria con un motore treno viene da https://www.philohome.com/ttrain/ttrain.htm
+
+## Moduli ricarica e Step-up (DC/DC boost)
+
+| Descrizione | Carica | Scarica | Note | Link|
+|-------------|-----|---|---|---|
+| USB-C, ricarica LiPo 1S e boost | 1A | | scalda, usare alimentatore max 1A | [shop](https://it.aliexpress.com/item/1005005656423941.html) |
+| USB-C/micro, ricarica LiPo 1S e boost | 1A | 2A | scalda, usare alimentatore max 1A| [shop](https://it.aliexpress.com/item/1005006859718795.html)|
+
+
