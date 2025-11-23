@@ -4,7 +4,7 @@
 |Batteria |  6x1.5V AAA  | pare 1S2P [vedi qua](https://www.eurobricks.com/forum/forums/topic/136273-buwizz-high-performance-lego-power-functions-controller-and-battery/page/44/)| 3S LiPo|
 |Vout|9V|7.4V|11.1V|
 |Capacità| - |2 celle 950 mAh|1 pacco 11.1V 3x800 mAh||Driver motori| 1 x LB1836M|4 x DRV8833 |4 x DRV8833 |
-|Driver| 2x 1A | 4x 1A | 4x 2A + 2x 4A |
+|Driver output| 2x 1A | 4x 1A | 4x 2A + 2x 4A |
 |Driver info|[link](https://www.pololu.com/file/0J25/LB1836M.pdf)|[link](https://philohome.com/pfrec/drv8833.pdf)| <--||Corrente/canale |1A|4A|?|
 | ||||
 | ||||		
