@@ -20,7 +20,7 @@ Proposta: utilizzare 2 celle in serie con BMS apposito. 7.4V è adatta come tens
 
 ## Driver motori
 
-|Driver|Corrente canale continua|Corrente picco|Note|Tensione lavoro|Approfondimenti|
+|Driver|Corrente canale continua|Corrente picco|Tensione lavoro|Note|Approfondimenti|
 |--|--|--|--|--|--|
 |DRV8833|1.2A|2A|2.7-10.8V||[info tecniche](https://www.pololu.com/product/2130)| 
 |DRV8835|1.2A|1.5A|0-11V||[info tecniche](https://www.pololu.com/product/2135)|	
