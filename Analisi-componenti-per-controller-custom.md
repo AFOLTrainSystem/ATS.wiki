@@ -24,8 +24,8 @@ Proposta: utilizzare 2 celle in serie con BMS apposito. 7.4V è adatta come tens
 |--|--|--|--|--|--|
 |DRV8833|1.2A|2A|2.7-10.8V||[info tecniche](https://www.pololu.com/product/2130)| 
 |DRV8835|1.2A|1.5A|0-11V||[info tecniche](https://www.pololu.com/product/2135)|	
-|WeMos MotorShield I2C v1.0|1.2A|?|2.5-15V| riprogrammarlo|[info tecniche](https://espeasy.readthedocs.io/en/latest/Plugin/P079_WemosMotorshield.html)|
-|WeMos MotorShield I2C v2.0|1.2A|3.2A| ?-15V|[riprogrammarlo prima dell'uso](https://hackaday.io/project/18439-motor-shield-reprogramming)|[info tecniche](https://www.wemos.cc/en/latest/d1_mini_shield/motor.html)|
+|WeMos MotorShield I2C v1.0|1.2A|?|2.5-15V|[riprogrammarlo prima dell'uso](https://hackaday.io/project/18439-motor-shield-reprogramming)|[info tecniche](https://espeasy.readthedocs.io/en/latest/Plugin/P079_WemosMotorshield.html)|
+|WeMos MotorShield I2C v2.0|1.2A|3.2A| ?-15V||[info tecniche](https://www.wemos.cc/en/latest/d1_mini_shield/motor.html)|
 
 
 Altri driver: https://www.pololu.com/category/11/brushed-dc-motor-drivers
