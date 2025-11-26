@@ -1,6 +1,9 @@
 
+Metodo più diffuso, utilizza materiale Bevins Bricks, tutorial completo qua:
+*https://www.reddit.com/r/LEGOtrains/comments/1mm1o4r/tutorialthe_ultimate_set_up_9v_to_pu_to_pybricks/
+
 Acquistabile ma sempre esaurito e molto caro: 
-https://bevinsbricks.com/store/ols/products/presale-2-wheel-9-volt-train-power-pickup
+* https://bevinsbricks.com/store/ols/products/presale-2-wheel-9-volt-train-power-pickup
 
 Boccole rame per pickup da ruote metallo:
 * https://www.omnimodellismo.it/products/boccole-ottone?_pos=1&_sid=876766436&_ss=r#gallery
