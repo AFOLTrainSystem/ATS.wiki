@@ -1,6 +1,6 @@
 
 Metodo più diffuso, utilizza materiale Bevins Bricks, tutorial completo qua:
-*https://www.reddit.com/r/LEGOtrains/comments/1mm1o4r/tutorialthe_ultimate_set_up_9v_to_pu_to_pybricks/
+* https://www.reddit.com/r/LEGOtrains/comments/1mm1o4r/tutorialthe_ultimate_set_up_9v_to_pu_to_pybricks/
 
 Acquistabile ma sempre esaurito e molto caro: 
 * https://bevinsbricks.com/store/ols/products/presale-2-wheel-9-volt-train-power-pickup
