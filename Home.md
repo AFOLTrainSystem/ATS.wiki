@@ -11,6 +11,6 @@ Architettura SW
 
 * [Bibliografia utile](https://github.com/AFOLTrainSystem/ATS/wiki/Link-utili-per-info-HW-SW)
 
-Tutorial riparazioni 9V
+* [Tutorial manutenzione e riparazioni](https://github.com/AFOLTrainSystem/ATS/wiki/Turorial-riparazione-e-manutenzione)
 
 Shop ricambi e parti (cavi, connettori, ...)
