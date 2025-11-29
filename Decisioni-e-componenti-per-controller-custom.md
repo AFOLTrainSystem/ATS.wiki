@@ -53,7 +53,9 @@ Note:
 * non usare stepper A4988 e DRV8825 perchè hanno tensione operativa oltre 8V quindi non possono essere usati se si usano LiPO 2S.
 
 
-## Confronto batterie custom
+## Confronto batterie 
+
+### Singola cella (1S, 3.7V)
 
 |Capacità cella mAh|mAh @9V|Wh @9V|ore @0.16A|Prezzo|Formato|€/ Wh @9V|Negozio|
 |----|---|---|---|----|---|--------|-----|
