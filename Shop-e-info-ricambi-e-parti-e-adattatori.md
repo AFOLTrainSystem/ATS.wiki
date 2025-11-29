@@ -1,7 +1,8 @@
 
 
 Adattatori PU / PF:
-* https://pv-productions.com/product-category/lego/accessories/
+* tutorial: https://www.eurobricks.com/forum/forums/topic/169094-powered-up-to-power-functions-adapter/
+* shop: https://pv-productions.com/product-category/lego/accessories/
 
 Connettori Power functions (Selezionare 10 pcs port):
 * https://it.aliexpress.com/item/1005004355862930.html?spm=a2g0o.order_list.order_list_main.15.75ff18022kEDJL&gatewayAdapt=usa2ita4itemAdapt
