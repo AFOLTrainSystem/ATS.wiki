@@ -9,7 +9,7 @@ Architettura SW
 * [Info HW commerciale LEGO e compatibile](https://github.com/AFOLTrainSystem/ATS/wiki/Info-HW-LEGO-e-compatibile)
 
 
-* [Bibliografia utile](https://github.com/AFOLTrainSystem/ATS/wiki/Link-utili-per-info-HW-SW)
+* [Bibliografia utile](https://github.com/AFOLTrainSystem/ATS/wiki/Bibliografia-utile-per-info-HW-SW)
 
 * [Tutorial manutenzione e riparazioni](https://github.com/AFOLTrainSystem/ATS/wiki/Turorial-riparazione-e-manutenzione)
 
