@@ -67,6 +67,12 @@ Note:
 
 La stima della durata della batteria con un motore treno viene da https://www.philohome.com/ttrain/ttrain.htm
 
+Fusibile ripristinabile PPTC per proteggere la batteria:
+* MC33151 - 16 VDC, 3 A, 5.1 A, 2 s, Rettangolare [Farnell](https://it.farnell.com/multicomp-pro/mc33151/fusibile-ptc-reset-radiale-16v/dp/1800706) - [Datasheet](https://www.farnell.com/datasheets/4592201.pdf) "It reliably holds 3A under normal conditions and trips at 5.1A within approximately 2 seconds, then reset automatically once the fault clears."
+
+
+
+
 ## Moduli ricarica e Step-up (DC/DC boost)
 
 | Descrizione | Carica | Scarica | Note | Link|
