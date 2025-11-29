@@ -13,4 +13,4 @@ Architettura SW
 
 * [Tutorial manutenzione e riparazioni](https://github.com/AFOLTrainSystem/ATS/wiki/Turorial-riparazione-e-manutenzione)
 
-Shop ricambi e parti (cavi, connettori, ...)
+* [Shop ricambi e parti (cavi, connettori, ...)](https://github.com/AFOLTrainSystem/ATS/wiki/Shop-ricambi-e-parti)
