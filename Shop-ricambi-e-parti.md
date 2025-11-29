@@ -1,8 +1,9 @@
 
 
+Adattatori PU / PF:
+* https://pv-productions.com/product-category/lego/accessories/
 
-Power functions
-Connettori:
+Connettori Power functions:
 * https://it.aliexpress.com/item/1005004355862930.html?spm=a2g0o.order_list.order_list_main.15.75ff18022kEDJL&gatewayAdapt=usa2ita4itemAdapt
 
 Cavo multipolare (sempre 24 awg o 24 gauge):
