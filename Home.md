@@ -5,7 +5,7 @@ Da definire home page wiki
 Architettura SW
 
 * [Informazioni per hardware controller custom](https://github.com/AFOLTrainSystem/ATS/wiki/Decisioni-e-componenti-per-controller-custom)
-* [Informazioni per pickup tensione 9V](https://github.com/AFOLTrainSystem/ATS/wiki/Info-pickup-9V)
+* [Informazioni per carrello pickup per prelevare 9V dai binari](https://github.com/AFOLTrainSystem/ATS/wiki/Info-pickup-9V)
 * [Info HW commerciale LEGO e compatibile](https://github.com/AFOLTrainSystem/ATS/wiki/Info-HW-LEGO-e-compatibile)
 
 
